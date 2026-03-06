@@ -1,0 +1,2 @@
+SignalId,SignalTime,ExpiryType,SignalType,Strike,EntryPrice,Stoploss,Target1,Target2,Confidence,Strength,SpotPrice,SnapshotCount,DataAgeMinutes,SignalFingerprint,Status,CloseReason,ExitPrice,PnlPoints,RMultiple,LastEvaluatedAt,ClosedAt,Source
+1,Mon Feb 23 2026 17:57:36 GMT+0530 (India Standard Time),WEEKLY,BUY_CE,25600,100,80,120,150,70,MODERATE_TREND,25500,5,1.5,WEEKLY|BUY_CE|25600.00|100.00|80.00|120.00|150.00,CLOSED,TARGET1,144.5,44.5,2.225,Mon Feb 23 2026 17:59:56 GMT+0530 (India Standard Time),Mon Feb 23 2026 17:59:56 GMT+0530 (India Standard Time),manual-test

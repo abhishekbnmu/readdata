@@ -1,0 +1,127 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [3 0 R] >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2248 >>
+stream
+BT
+/F1 11 Tf
+50 800 Td
+(Options Dashboard - Work Summary) Tj
+0 -14 Td
+(Generated: 2026-02-24 01:41) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(What was implemented today) Tj
+0 -14 Td
+(1. Email alert workflow) Tj
+0 -14 Td
+(- BUY_CE/BUY_PE alerts to Gmail) Tj
+0 -14 Td
+(- Added Stop Loss, Target1, Target2 in email body) Tj
+0 -14 Td
+(- Added PDF report attachment support from Report folder) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(2. Data and storage improvements) Tj
+0 -14 Td
+(- Signal logging table with context fields) Tj
+0 -14 Td
+(- API for signal stats and CSV export) Tj
+0 -14 Td
+(- Added adaptive context columns: MarketRegime, FlowBias, IVBucket) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(3. Timezone and reporting) Tj
+0 -14 Td
+(- IST-focused handling for day profile/regime tracking) Tj
+0 -14 Td
+(- Report upload/attach flow for PDF) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(4. Market regime and dashboard) Tj
+0 -14 Td
+(- Added market regime detection and top dashboard card) Tj
+0 -14 Td
+(- Added separate Learning Analytics page in new tab) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(5. Self-learning engine) Tj
+0 -14 Td
+(- Adaptive multipliers from historical win-rate/expectancy) Tj
+0 -14 Td
+(- Context-based adaptive guard blocking weak setups) Tj
+0 -14 Td
+(- Daily risk guard endpoint and integration in signal engine) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(6. Risk controls) Tj
+0 -14 Td
+(- TIME_EXIT and NO_MOVE_EXIT for open trades) Tj
+0 -14 Td
+(- Daily loss and consecutive-loss cooldown guard) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(7. Signal quality upgrades) Tj
+0 -14 Td
+(- Data anomaly detector before trade decisions) Tj
+0 -14 Td
+(- Regime transition dampener \(temporary threshold increase\)) Tj
+0 -14 Td
+(- Strike quality selection using spread/depth/volume) Tj
+0 -14 Td
+(- Alert priority with throttling \(HIGH/MEDIUM/LOW\)) Tj
+0 -14 Td
+(- Added top reason explanations in signal output) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(8. ML-style learning additions) Tj
+0 -14 Td
+(- Model training from past closed trades) Tj
+0 -14 Td
+(- Auto parameter optimization loop \(threshold/floors\)) Tj
+0 -14 Td
+(- Out-of-sample train/test validation gate) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Notes) Tj
+0 -14 Td
+(- Build checks passed after changes.) Tj
+0 -14 Td
+(- Existing warning remains: duplicate borderLeft key in NiftyOptionSignals.jsx.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000002547 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2617
+%%EOF
